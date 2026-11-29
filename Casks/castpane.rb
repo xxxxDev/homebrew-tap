@@ -1,9 +1,9 @@
 cask "castpane" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "2026.11.24"
-  sha256 arm:   "876782214a913e08f6d52803184e7c57cde8d17f455162f6613167d9d391a059",
-         intel: "ba73bfeb28942c60e969399715303a7d10e09f0d9a0fe92ef0976122ced3d599"
+  version "2026.11.29"
+  sha256 arm:   "e76c2b92cca314c8096fe5fd51f0564598cac91a8d0e049682878be92360d1ff",
+         intel: "4194c201b472343332df9e12270b2c7dded4b26c6ea9ee9abd54e0bbdcfb3461"
 
   url "https://github.com/xxxxDev/castpane/releases/download/v#{version}/Castpane-#{version.sub(/-beta$/, "")}-#{arch}.dmg"
   name "Castpane"
