@@ -1,6 +1,6 @@
 cask "ipa-loom" do
-  version "2026.12.1"
-  sha256 "782f6b31b2e871911d59931fcb9a190e057d8d8a3abf4b78e30754c00f291bad"
+  version "2026.12.5"
+  sha256 "8e68eef2be39b25c7438c278b612085194fca62388992417259b22bd406c8910"
 
   url "https://github.com/xxxxDev/ipa-loom/releases/download/v#{version}/IPA-Loom-#{version}-arm64.dmg"
   name "IPA Loom"
